@@ -4,8 +4,10 @@ The PHASE model enables the automatic derivation of Germany-wide raster data rep
 * **fPHASE.R** - wrapper file, which enbales the import, parametrization and excecution of all sub-functions. There, global settings have to be made concerning working directories or sub-folders storing input and output data.
 * **fPackages.R** - contains the function \texttt{loadandinstall()} for an automatic  download and installation of all required packages.
 
+<img src="./img.png" width="100" height="100">
+
 <figure>
-  <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.png" style="width="100"">
+  <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.png" width=50%>
   <figcaption> Relations between fPHASE functions </figcaption>
 </figure>
 
