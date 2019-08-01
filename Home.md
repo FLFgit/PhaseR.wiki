@@ -5,7 +5,7 @@ The PHASE model enables the automatic derivation of Germany-wide raster data rep
 * **fLoadInstall.R** - defines the function *fLoadInstall()* for an automatic  download and installation of all required packages.
 
 <figure>
- <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/flowchart_functions.jpg" width=65% />
+ <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.jpg" width=65% />
  <div<figcaption>Figure 1: Relations between fPHASE functions</figcaption></div>
 </figure>
 
