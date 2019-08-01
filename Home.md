@@ -5,8 +5,8 @@ The PHASE model enables the automatic derivation of Germany-wide raster data rep
 * **fPackages.R** - contains the function \texttt{loadandinstall()} for an automatic  download and installation of all required packages.
 
 <figure>
-  <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.png" alt="Trulli" style="width:100%">
-  <figcaption>Fig.1 - Trulli, Puglia, Italy.</figcaption>
+  <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.png" alt="Trulli" style="width:75%">
+  <figcaption> Relations between fPHASE functions </figcaption>
 </figure>
 
-<img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.png" width="450">
+
