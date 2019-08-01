@@ -6,6 +6,6 @@ The PHASE model enables the automatic derivation of Germany-wide raster data rep
 
 <figure>
  <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.png" width=65% />
- <div<figcaption>Figure 1: Relations between fPHASE functions</figcaption>
+ <div<figcaption>Figure 1: Relations between fPHASE functions</figcaption></div>
 </figure>
 
