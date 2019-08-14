@@ -4,6 +4,10 @@ The procedure starts with the download of all crop-specific phenological observa
 
 * **fPHASE.R** - wrapper file, which enbales the import, parametrization and excecution of all sub-functions. There, global settings have to be made concerning working directories or sub-folders storing input and output data.
 * **fLoadInstall.R** - defines the function *fLoadInstall()* for an automatic  download and installation of all required packages.
+* **fImportPhenObs.R** - 
+* **fPhaseStation.R** -
+* **fLoadPhaseStation.R** -
+
 
 <figure>
  <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPHASE_functions.jpg" width=65% />
