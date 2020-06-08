@@ -1,2 +1,4 @@
-* **Description**: Load required packages and download or install non-existent packages
-* **Function call**: `fLoadInstall()`
+Function for activating, downloading or installing of all required packages
+
+** Function call**: `fLoadInstall()`
+**
