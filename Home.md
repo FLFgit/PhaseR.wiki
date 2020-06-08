@@ -10,7 +10,7 @@ The procedure starts with the download of all crop-specific phenological observa
 
 
 <figure>
- <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPhase.png" width=65% />
+ <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPhase.png" height=65% />
  <div<figcaption>Figure 1: Relations between fPHASE functions</figcaption></div>
 </figure>
 
