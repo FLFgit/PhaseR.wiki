@@ -12,4 +12,4 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
 
 ## Results
 * [Plant-ID]_[annual,immediate].txt -> file name of downloaded observation data set
- * Columns
+   - Columns
