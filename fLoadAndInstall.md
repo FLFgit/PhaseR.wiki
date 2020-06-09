@@ -1,4 +1,4 @@
 Function for activating, downloading or installing of all necessary packages
 
 ### Source
-https://github.com/EMRAgit/fPHASE/blob/master/functions/fLoadAndInstall.R
+https://github.com/EMRAgit/fPHASE/blob/master/function/fLoadAndInstall.R
