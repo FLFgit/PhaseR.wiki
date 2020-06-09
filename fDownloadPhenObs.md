@@ -13,11 +13,11 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
 ## Results
 * [Plant-ID]_[annual,immediate].txt -> file name of downloaded observation data set
   - Columns
-    - Qualitetsniveau
-    - STATION_ID
-    - Referenzjahr
-    - Objekt_id.Pflanze
-    - Phase_id.Phase
-    - Eintrittsdatum
-    - Eintrittsdatum_QB
-    - Jultag
+    - Qualitetsniveau -> DWD quality level 
+    - STATION_ID -> ID of phenological observation
+    - Referenzjahr -> year of observation 
+    - Objekt_id.Pflanze -> plant ID (DWD code)
+    - Phase_id.Phase -> phase ID (DWD code)
+    - Eintrittsdatum -> date of a beginning phenological phase
+    - Eintrittsdatum_QB -> quality flag
+    - Jultag -> day of the year of a beginning phenological phase 
