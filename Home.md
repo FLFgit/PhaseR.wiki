@@ -4,6 +4,6 @@ Figure 1 illustrates the relations of the functions. After activating all necess
 
 <figure>
  <img src="https://github.com/EMRAgit/fPHASE/blob/master/input/fPHASE.png" out.width=50% />
- <div<figcaption>Figure 1: Relations between fPHASE functions</figcaption></div>
+ <div<figcaption>Figure 1: Relations between fPHASE functions (P = Phases, F = Filter variants)</figcaption></div>
 </figure>
 
