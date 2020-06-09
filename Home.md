@@ -3,7 +3,7 @@ The PHASE model enables the automatic derivation of Germany-wide raster data rep
 Figure 1 illustrates the relations of the functions. After activating all necessary packages (function [fLoadAndInstall](https://github.com/EMRAgit/fPHASE/wiki/fLoadInstall())), the procedure starts with the download of all crop-specific phenological observations (function DownloadPhenObs). Then, the observations are coupled with daily temperatures (functions fPhaseStation and fLoadTemp). For each phase-specific observation, a year-specific temperature sum is calculated (fTeffSumm). By applying an optimization procedure, different variants of statistically filtered temperature sum distributions are derived (function fDoyCrit), which are used for the calculation of Krige cross-validation parameters (function fPhaseKrigeCV). Applying the function fFilterAssessment leads to observations, which are optimal regarding both observation number and validation parameters. The final filtering variant goes into an interpolation algorithm (fPhaseInterpolation), which results in a year- and phase-specific raster data set.
 
 <figure>
- <img src="https://github.com/EMRAgit/fPHASE/blob/master/_input/fPhase.png" out.width=50% />
+ <img src="https://github.com/EMRAgit/fPHASE/blob/master/input/fPhase.png" out.width=50% />
  <div<figcaption>Figure 1: Relations between fPHASE functions</figcaption></div>
 </figure>
 
