@@ -1,4 +1,4 @@
-Download phenological observations from the DWD Climate Data Centre (CDC)
+Download phenological observations from the [DWD Climate Data Centre](https://www.dwd.de/EN/climate_environment/cdc/cdc_node.html) (CDC) Open Data
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/_functions/fDownloadPhenObs.R
