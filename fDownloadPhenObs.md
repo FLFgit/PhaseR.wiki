@@ -12,7 +12,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
 
 ## Output
 * [Plant-ID]_[annual,immediate].txt -> file name of downloaded annual or immediate observation data set
-  - Columns
+  - Column names are related to the [phenological observations' description](https://github.com/EMRAgit/fPHASE/blob/master/input/DESCRIPTION_obsgermany_phenology_annual_reporters_crops_historical_en.pdf)
     - QL -> DWD quality level (Qualitaetsniveau)
     - STATION -> ID of a phenological observation station (Stations_id)
     - YEAR-> year of observation (Referenzjahr)
