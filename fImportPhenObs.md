@@ -9,5 +9,4 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fImportPhenObs.R
 * annual=TRUE -> import of annual (TRUE) or immediate observations (FALSE)
 
 ## Output
-* 
-* 
+* data frame object containing phenological observations
