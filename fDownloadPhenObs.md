@@ -10,7 +10,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
 * OUT.DIR -> directory of resulting observation data sets
 * replace=TRUE -> new observation data sets replace older ones (TRUE) or not (FALSE)
 
-## Results
+## Output
 * [Plant-ID]_[annual,immediate].txt -> file name of downloaded observation data set
   - Columns
     - Qualitetsniveau -> DWD quality level 
