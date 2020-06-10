@@ -11,7 +11,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
 * replace=TRUE -> new observation data sets replace older ones (TRUE) or not (FALSE)
 
 ## Output
-* [Plant-ID]_[annual,immediate].txt -> file name of downloaded observation data set
+* [Plant-ID]_[annual,immediate].txt -> file name of downloaded annual or immediate observation data set
   - Columns
     - Qualitetsniveau -> DWD quality level 
     - STATION_ID -> ID of a phenological observation station
