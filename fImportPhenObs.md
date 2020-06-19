@@ -1,4 +1,4 @@
-Import phenological observations as result from the function fDownloadPhenObs()
+Import plant-specific phenological observations as result from the function fDownloadPhenObs()
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fImportPhenObs.R
@@ -9,4 +9,5 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fImportPhenObs.R
 * annual=TRUE -> import of annual (TRUE) or immediate observations (FALSE)
 
 ## Output
-* data frame object containing phenological observations
+* data frame object containing plant-specific phenological observations
+* 
