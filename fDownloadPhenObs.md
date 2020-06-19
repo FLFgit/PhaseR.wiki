@@ -20,4 +20,4 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
     - PHASE -> DWD phase code (Phase_id)
     - DATE -> date of a beginning phenological phase (Eintrittsdatum)
     - QF -> quality flag (Eintrittsdatum_QB)
-    - DOY -> day of the year (DOY) of a beginning phenological phase (Jultag)
+    - DOY -> day of the year of a beginning phenological phase (Jultag)
