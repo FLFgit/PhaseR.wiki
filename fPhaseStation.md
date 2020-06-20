@@ -22,3 +22,19 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 * OUTRM -> removal of outliers is TRUE or FALSE
 
 ## Output
+* spatial point object containing year and phase-specific phenological observations
+  - STATION
+  - ID
+  - X
+  - Y
+  - GRID_ID
+  - X_2
+  - Y_2
+  - QL
+  - YEAR 
+  - PLANT
+  - PHASE
+  - DATE
+  - QF 
+  - DOY
+  - DOY_start
