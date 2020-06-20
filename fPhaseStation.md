@@ -11,7 +11,7 @@ Coupling of year- and phase-specific observations and phenological stations
 https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 
 ## Parameters
-* PHENO.OBS -> 
+* PHENO.OBS -> Phenological observations resulting from  function "fImportPhenObs()"
 * IN.DIR -> directory with phenological stations' file
 * PHENO.STATIONS -> ESRI shape file of all phenological stations
 * PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/_input/AvailablePhases.txt)
