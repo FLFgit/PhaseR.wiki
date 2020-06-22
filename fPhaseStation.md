@@ -23,18 +23,16 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 
 ## Output
 * spatial point object containing year and phase-specific phenological observations
-  - STATION
-  - ID
-  - X
-  - Y
-  - GRID_ID
-  - X_2
-  - Y_2
-  - QL
-  - YEAR 
-  - PLANT
-  - PHASE
-  - DATE
-  - QF 
-  - DOY
-  - DOY_start
+  - STATION: ID of a phenological observation station
+  - ID: object ID
+  - X: X coordinate ([https://spatialreference.org/ref/epsg/31467/](EPSG 31467))
+  - Y: Y coordniate ([https://spatialreference.org/ref/epsg/31467/](EPSG 31467))
+  - GRID_ID: IDs of grid cell polygone shape file 
+  - QL: DWD quality level
+  - YEAR: year of observation
+  - PLANT: DWD plant code
+  - PHASE: DWD phase code
+  - DATE: date of a beginning phenological phase
+  - QF: quality flag 
+  - DOY: day of the year of a beginning phenological phase
+  - DOY_start: starting DOY, from which temperature sums are calculated
