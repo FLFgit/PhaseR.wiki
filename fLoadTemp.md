@@ -1,5 +1,5 @@
 Load interpolated temperature data for a specific vegetation period
-* Germany-wide temperature data are provided by the German Weather Service. For this application, data of each single year are stored in a csv-file, which is related to a polygon shape file (fPHASE/INPUT/WEATHER_GRID_EPSG31467.shp) representing Germany-wide weather grid cells
+* Germany-wide temperature data are provided by the German Weather Service. For this application, data of each single year are stored in a csv-file, which is related to a polygon shape file (fPHASE/INPUT/WEATHER_GRID_EPSG31467.shp) representing Germany-wide weather grid cells:
    - Column 1: GRID_ID of WEATHER_GRID_EPSG31467.shp
    - Columns 2-367: Daily temperatures [°C x 10]
 
@@ -7,17 +7,10 @@ Load interpolated temperature data for a specific vegetation period
 https://github.com/EMRAgit/fPHASE/blob/master/function/fLoadTemp.R
 
 ## Parameters
-* PHENO.OBS -> Phenological observations resulting from  function "fImportPhenObs()"
-* IN.DIR -> directory with phenological stations' file
-* PHENO.STATIONS -> ESRI shape file of all phenological stations
-* PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/_input/AvailablePhases.txt)
-* PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/_input/AvailablePhases.txt)
-* YEAR -> year of observation
-* start.Phase=10 -> determining the starting phase
-* start.Day=1 -> determining the starting DOY
-* OUTRM -> removal of outliers is TRUE or FALSE
-* F.IV = 1.5 -> Removal of outliers by applying a statistical filter, which only considers observations within an interval (F.IV) of 1.5 standard deviations around
-the mean of the total data set
+* PHASE.STATION -> result from function [fPhaseStation](https://github.com/EMRAgit/fPHASE/wiki/fPhaseStation)
+* IN.DIR -> directory with csv-files of daily temperatures
+* PARAMETER = csv-file prefix
+
 
 ## Output
 * spatial point object containing year and phase-specific phenological observations
