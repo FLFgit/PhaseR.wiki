@@ -21,7 +21,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 * F.IV -> Removal of outliers by applying a statistical filter, which only considers observations within an interval F.IV of standard deviations around the mean of the total data set (default = 1.5)
 
 ## Output
-Spatial point object containing year and phase-specific phenological observations
+Spatial point object containing year and phase-specific phenological observations:
  - STATION: ID of a phenological observation station
  - ID: object ID
  - X: X coordinate ([https://spatialreference.org/ref/epsg/31467/](EPSG 31467))
