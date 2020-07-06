@@ -1,11 +1,9 @@
-Coupling of year- and phase-specific observations and phenological stations
-* A shape file of all phenological stations is related to year- and phase-specific observations (output from function fImportPhenObs). 
+Coupling of year- and phase-specific observations and corresponding phenological stations
+* A shape file of all available phenological stations is related to year- and phase-specific observations (output from function [fImportPhenObs}(https://github.com/EMRAgit/fPHASE/wiki/fImportPhenObs)). 
 * During the coupling operation, the actual observed phase-specific days of the year (DOY) and the corresponding starting DOYs are determined.
-* There are two options to derermin starting DOYs (column "DOY_start"):
+* There are two options to determin starting DOYs (column "DOY_start"):
    - Summer crops: DOY_start = 1
    - Winter crops: for spring and summer phases of the current year -> DOY_start corresponds to the starting DOY of phase 10 observed in previous year
-
-
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
@@ -20,6 +18,8 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 * start.Phase=10 -> determining the starting phase
 * start.Day=1 -> determining the starting DOY
 * OUTRM -> removal of outliers is TRUE or FALSE
+* IV = 1.5 -> Removal of outliers by applying a statistical which only considers observations within an interval (IV) of 1.5 standard deviations around
+the mean of the total data set
 
 ## Output
 * spatial point object containing year and phase-specific phenological observations
