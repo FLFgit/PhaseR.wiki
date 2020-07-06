@@ -17,9 +17,8 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 * YEAR -> year of observation
 * start.Phase=10 -> determining the starting phase
 * start.Day=1 -> determining the starting DOY
-* OUTRM -> removal of outliers is TRUE or FALSE
-* F.IV = 1.5 -> Removal of outliers by applying a statistical filter, which only considers observations within an interval (F.IV) of 1.5 standard deviations around
-the mean of the total data set
+* OL.RM -> removal of outliers is TRUE or FALSE (default = TRUE)
+* F.IV -> Removal of outliers by applying a statistical filter, which only considers observations within an interval F.IV of standard deviations around the mean of the total data set (default = 1.5)
 
 ## Output
 * spatial point object containing year and phase-specific phenological observations
