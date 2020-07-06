@@ -18,7 +18,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 * start.Phase=10 -> determining the starting phase
 * start.Day=1 -> determining the starting DOY
 * OUTRM -> removal of outliers is TRUE or FALSE
-* IV = 1.5 -> Removal of outliers by applying a statistical which only considers observations within an interval (IV) of 1.5 standard deviations around
+* F.IV = 1.5 -> Removal of outliers by applying a statistical filter, which only considers observations within an interval (F.IV) of 1.5 standard deviations around
 the mean of the total data set
 
 ## Output
