@@ -16,4 +16,4 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fLoadTemp.R
 Data frame with weather grid ID and temperatures related to a vegetation period
   * GRID_ID: raster cell ID related to WEATHER_GRID_EPSG31467.shp
   - T[1:365]: daily temperatures [°C x 10] of the year of harvest
-  - T[-X:-1]: only for winter crops -> daily temperatures [°C x 10] of the year of sowing. -X results from 365-DOY. 
+  - T[-X:-1] (only for winter crop):  daily temperatures [°C x 10] of the year of sowing (-X=DOY-365). 
