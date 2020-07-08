@@ -4,6 +4,6 @@ Figure 1 illustrates the relations of the functions. After activating all necess
 
 <figure>
  <img src="https://github.com/EMRAgit/fPHASE/blob/master/input/PHASE_workflow.png" out.width=50% />
- <div<figcaption>Figure 1: Relations between fPHASE functions for the derivation of year- and plant-specific phenological phases (P = Phases, F = Filter variants)</figcaption></div>
+ <div<figcaption>Figure 1: Relations between fPHASE functions for the derivation of year- and plant-specific phenological phases (P = Phases)</figcaption></div>
 </figure>
 
