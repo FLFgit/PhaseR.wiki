@@ -10,9 +10,10 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fTeffSum.R
 * PHASE.STATION -> result from function [fLoadTemp](https://github.com/EMRAgit/fPHASE/wiki/fLoadTemp)
 
 ## Output
-* GRID_ID
-* LON
-* LAT
+Shape file of phase-specific daily temperatures and temperature sums
+* GRID_ID: raster cell ID related to WEATHER_GRID_EPSG31467.shp
+* LON: Longitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
+* LAT: Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
 * STATION_ID
 * YEAR
 * PLANT
@@ -20,4 +21,6 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fTeffSum.R
 * DATE
 * DOY
 * DOY_start
-* T
+  - GRID_ID: 
+  - T[1:365]: daily temperatures [°C x 10] of the year of harvest
+  - T[-X:-1] (only for winter crops):  daily temperatures [°C x 10] of the year of sowing (-X=DOY-365)
