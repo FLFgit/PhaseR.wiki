@@ -10,7 +10,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fImportPhenObs.R
 
 ## Output
 * [Annual,Immediate]Observations_[PLANT].png -> Plot of yearly phase- and plant-specific observations 
-* data frame object containing plant-specific phenological observations
+* Data frame object containing plant-specific phenological observations
     - QL -> DWD quality level
     - STATION -> ID of a phenological observation station
     - YEAR-> year of observation
