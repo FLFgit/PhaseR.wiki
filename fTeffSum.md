@@ -19,8 +19,8 @@ Shape file of phase-specific daily temperatures and temperature sums
 * PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
 * DATE -> date of a beginning phenological phase
-* DOY
-* DOY_start
-  - GRID_ID: 
-  - T[1:365]: daily temperatures [°C x 10] of the year of harvest
-  - T[-X:-1] (only for winter crops):  daily temperatures [°C x 10] of the year of sowing (-X=DOY-365)
+* DOY ->  day of the year of a beginning phenological phase
+* DOY_start -> starting DOY, from which temperature sums are calculated
+* T[1:365] -> daily temperatures [°C x 10] of the year of harvest
+* T[-X:-1] (only for winter crops) ->  daily temperatures [°C x 10] of the year of sowing (-X=DOY-365)
+* T_SUMS -> phase- and station-specific temperature sums
