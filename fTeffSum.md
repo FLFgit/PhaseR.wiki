@@ -10,3 +10,14 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fTeffSum.R
 * PHASE.STATION -> result from function [fLoadTemp](https://github.com/EMRAgit/fPHASE/wiki/fLoadTemp)
 
 ## Output
+* GRID_ID
+* LON
+* LAT
+* STATION_ID
+* YEAR
+* PLANT
+* PHASE
+* DATE
+* DOY
+* DOY_start
+* T
