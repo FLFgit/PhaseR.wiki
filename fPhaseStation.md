@@ -25,7 +25,7 @@ Spatial point object containing year and phase-specific phenological observation
  - STATION: ID of a phenological observation station
  - ID: object ID
  - X: X coordinate ([EPSG 31467](https://spatialreference.org/ref/epsg/31467/))
- - Y: Y coordniate ([https://spatialreference.org/ref/epsg/31467/](EPSG 31467))
+ - Y: Y coordniate ([EPSG 31467](https://spatialreference.org/ref/epsg/31467/))
  - GRID_ID: IDs of grid cell polygone shape file 
  - QL: DWD quality level
  - YEAR: year of observation
