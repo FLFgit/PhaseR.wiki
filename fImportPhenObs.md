@@ -5,7 +5,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fImportPhenObs.R
 
 ## Parameters
 * IN.DIR -> directory with downloaded phenological observations
-* PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/AvailablePhases.txt)
+* PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
 * annual=TRUE -> import of annual (TRUE) or immediate observations (FALSE)
 
 ## Output
