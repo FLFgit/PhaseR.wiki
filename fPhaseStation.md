@@ -12,8 +12,8 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseStation.R
 * PHENO.OBS -> Phenological observations resulting from  function "fImportPhenObs()"
 * IN.DIR -> directory with phenological stations' file
 * PHENO.STATIONS -> ESRI shape file of all phenological stations
-* PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/_input/AvailablePhases.txt)
-* PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/_input/AvailablePhases.txt)
+* PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/_input/NamesPhases.txt)
+* PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlants.txt)
 * YEAR -> year of observation
 * start.Phase=10 -> determining the starting phase
 * start.Day=1 -> determining the starting DOY
