@@ -14,8 +14,8 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fImportPhenObs.R
     - QL -> DWD quality level
     - STATION -> ID of a phenological observation station
     - YEAR-> year of observation
-    - PLANT -> DWD plant code
-    - PHASE -> DWD phase code
+    - PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
+    - PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
     - DATE -> date of a beginning phenological phase
     - QF -> quality flag
     - DOY -> day of the year of a beginning phenological phase
