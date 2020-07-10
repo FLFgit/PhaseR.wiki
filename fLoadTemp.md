@@ -1,5 +1,5 @@
 Load interpolated temperature data for a specific vegetation period
-* Germany-wide temperature data are provided by the German Weather Service. For this application, data of each single year are stored in a csv-file, which is related to a polygon shape file (fPHASE/INPUT/WEATHER_GRID_EPSG31467.shp) representing Germany-wide weather grid cells:
+* Germany-wide temperature data are provided by the German Weather Service. For this application, data of each single year are stored in a csv-file, which is related to a polygon shape file (fPHASE/INPUT/WEATHER_GRID_EPSG31467.zip) representing Germany-wide weather grid cells:
    - Column 1: GRID_ID of WEATHER_GRID_EPSG31467.shp
    - Columns 2-367: Daily temperatures [°C x 10]
 * For summer crops, the year-specific temperatures are extracted. Winter crops also consider the temperatures of the previous year.
@@ -14,6 +14,6 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fLoadTemp.R
 
 ## Output
 Data frame with weather grid ID and temperatures related to a vegetation period
-  - GRID_ID: raster cell ID related to WEATHER_GRID_EPSG31467.shp
+  - GRID_ID: raster cell ID related to Germany-wide weather grid cells (fPHASE/INPUT/WEATHER_GRID_EPSG31467.zip)
   - T[1:365]: daily temperatures [°C x 10] of the year of harvest
   - T[-X:-1] (only for winter crops):  daily temperatures [°C x 10] of the year of sowing (-X=DOY-365)
