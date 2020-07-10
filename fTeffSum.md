@@ -17,8 +17,8 @@ Shape file of phase-specific daily temperatures and temperature sums
 * LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
 * STATION_ID -> ID of a phenological observation station
 * YEAR -> year of observation
-* PHASE -> DWD [phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
-* PLANT -> DWD [crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+* PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
+* PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
 * DATE -> date of a beginning phenological phase
 * DOY ->  day of the year of a beginning phenological phase
 * DOY_start -> starting DOY, from which temperature sums are calculated
