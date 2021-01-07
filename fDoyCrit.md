@@ -7,7 +7,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 ## Parameters
 * TEMP.PHENO
 * OUT.DIR
-* F.STD1=1.5
+* F.STD=1.5
 
 ## Output
 Shape file of phase-specific daily temperatures and temperature sums
