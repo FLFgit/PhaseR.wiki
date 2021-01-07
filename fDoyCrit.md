@@ -1,15 +1,20 @@
-Determination of optimal quantiles and days the year (DOY) on which quantiles of phase-specific temperature sums are exceeded"
-*
+Determination of optimal quantiles and days the year (DOY) on which quantiles of phase-specific temperature sums are exceeded
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 
+
+
 ## Parameters
-* TEMP.PHENO
-* OUT.DIR
-* F.STD=1.5
+* TEMP.PHENO -> result from function [fTeffSum](https://github.com/EMRAgit/fPHASE/wiki/fTeffSum)
+* OUT.DIR -> directory of filtering result * F.STD=1.5
+* F.STD=1.5 -> removal of outliers by applying a statistical filter, which considers observations within a interval F.STD of standard deviation around the mean (right tail) of the data set (default = 1.5)
+* Q1 -> start of the quantitle intervall
+* Q2 -> end of the quantitle intervall
+
 
 ## Output
+Determination of optimal quantiles and days the year (DOY) on which quantiles of phase-specific temperature sums are exceeded
 Shape file of phase-specific daily temperatures and temperature sums
 * GRID_ID -> raster cell ID related to WEATHER_GRID_EPSG31467.shp
 * LON -> Longitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
