@@ -8,7 +8,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 * OUT.DIR -> directory of filtering result
 * Q1 -> start of the quantitle intervall
 * Q2 -> end of the quantitle intervall
-* F.STD=1.5 -> applying a statistical filter, which compares the absolute difference of observed and critical DOY with a user-defined F.STD value of standard deviation (default = 1.5)
+* F.STD=1.5 -> applying a statistical filter, which compares the absolute mean error of observed and critical DOYs with a user-defined F.STD value of observed DOY standard deviation (default = 1.5)
 
 ## Output
 Determination of optimal quantiles and days the year (DOY) on which quantiles of phase-specific temperature sums are exceeded
