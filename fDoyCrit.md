@@ -8,8 +8,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 ## Parameters
 * TEMP.PHENO -> result from function [fTeffSum](https://github.com/EMRAgit/fPHASE/wiki/fTeffSum)
 * OUT.DIR -> directory of filtering result
-* OL.RM -> removal of outliers is TRUE or FALSE (default = TRUE)
-* F.STD=1.5 -> removal of outliers by applying a statistical filter, which considers observations within a interval F.STD of standard deviation around the mean (right tail) of the data set (default = 1.5)
+* F.STD=1.5 -> removal of outliers by applying a statistical filter, which considers observations within a interval F.STD of standard deviation around the mean (right tail) of temperature sums (default = 1.5)
 * Q1 -> start of the quantitle intervall
 * Q2 -> end of the quantitle intervall
 
