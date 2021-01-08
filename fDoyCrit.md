@@ -3,15 +3,12 @@ Determination of optimal quantiles and days the year (DOY) on which quantiles of
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 
-
-
 ## Parameters
 * TEMP.PHENO -> result from function [fTeffSum](https://github.com/EMRAgit/fPHASE/wiki/fTeffSum)
 * OUT.DIR -> directory of filtering result
-* F.STD=1.5 -> removal of outliers by applying a statistical filter, which considers observations within a interval F.STD of standard deviation around the mean (right tail) of temperature sums (default = 1.5)
 * Q1 -> start of the quantitle intervall
 * Q2 -> end of the quantitle intervall
-
+* F.STD=1.5 -> applying a statistical filter, which compares the absolute difference of observed and critical DOY with a user-defined F.STD value of standard deviation (default = 1.5)
 
 ## Output
 Determination of optimal quantiles and days the year (DOY) on which quantiles of phase-specific temperature sums are exceeded
