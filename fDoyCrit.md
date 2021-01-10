@@ -26,4 +26,4 @@ Shape file of phase-specific daily temperatures and temperature sums
 * T[1:365] -> daily temperatures [°C x 10] of the year of harvest
 * T[-X:-1] -> only for winter crops: daily temperatures [°C x 10] of the year of sowing (-X=DOY-365) beginning with the DOY of sowing
 * T_SUMS -> phase- and station-specific temperature sums
-* DOY_PHASE -> 
+* DOY_PHASE -> DOY on which a specific temperature sum quantile is exceeded 
