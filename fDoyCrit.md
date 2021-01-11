@@ -1,4 +1,4 @@
-Determination of optimal quantiles and days the year (DOY) on which quantiles of phase-specific temperature sums are exceeded
+Determination of optimal quantiles and days of the year (critical DOY) on which quantiles of phase-specific temperature sums are exceeded
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
