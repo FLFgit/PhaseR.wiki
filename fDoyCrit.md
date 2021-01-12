@@ -5,6 +5,9 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 
 ## Parameters
 * TEMP.PHENO -> result from function [fTeffSum](https://github.com/EMRAgit/fPHASE/wiki/fTeffSum)
+* PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
+* PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+* YEAR -> year of observation
 * OUT.DIR -> directory of filtering result
 * Q1 -> start of the quantitle intervall
 * Q2 -> end of the quantitle intervall
@@ -17,7 +20,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
   - RMSE -> Root Mean Square Error between between observed and critical (filtered) DOYs
   - ME ->  Mean Absolute Error between between observed and critical (filtered) DOYs
 
-* Shape file of phase-specific daily temperatures and temperature sums
+* DOY[PLANT]-[PHASE]_[YEAR]_FSTD[F.STD].shp -> Shape file of phase-specific daily temperatures and temperature sums
   - GRID_ID -> raster cell ID related to WEATHER_GRID_EPSG31467.shp
   - LON -> Longitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
   - LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
