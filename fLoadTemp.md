@@ -11,6 +11,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fLoadTemp.R
 * PHASE.STATION -> result from function [fPhaseStation](https://github.com/EMRAgit/fPHASE/wiki/fPhaseStation)
 * IN.DIR -> directory with csv-files of year-specific daily temperatures
 * PARAMETER = csv-file prefix
+* YEAR -> year of observation
 
 ## Output
 Data frame with weather grid ID and temperatures related to a vegetation period
