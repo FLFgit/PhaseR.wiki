@@ -4,15 +4,29 @@ Interpolation of filtered phenological observations
 https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
 
 ## Parameters
+* DEM.DIR -> directory of digital elevation model (DEM) file
 * PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
-* YEAR -> year of observation
+* SHP.DIR-> directory with filtered phenological observations (result from function [fFilterAssessment](https://github.com/EMRAgit/fPHASE/wiki/fFilterAssessment)
 * OUT.DIR -> directory of interpolation result
-* Q
+* KRIGE=TRUE -> KRIGE interpolation is carried out; otherwise a SPLINE interpolation is excecuted
+
 
 ## Output
-* QOPT[PLANT]-[PHASE]_[YEAR]_FSTD[1-10].csv -> quantile specific accuracy metrics
-  - Q -> quantile
-  - R -> Pearson correlation coefficient between observed and critical (filtered) DOYs
-  - RMSE -> Root Mean Square Error between between observed and critical (filtered) DOYs
-  - ME ->  Mean Absolute Error between between observed and critical (filtered) DOYs
+* DOY_[PLANT]-[PHASE]_[YEAR].shp -> shape file of optimal filtered observations
+  - GRID_ID -> raster cell ID related to WEATHER_GRID_EPSG31467.shp
+  - LON -> Longitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
+  - LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
+  - STATION_ID -> ID of a phenological observation station
+  - YEAR -> year of observation
+  - PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
+  - PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+  - DATE -> date of a beginning phenological phase
+  - DOY ->  day of the year of a beginning phenological phase
+  - DOY_start -> starting DOY, from which temperature sums are calculated
+  - T[1:365] -> daily temperatures [°C x 10] of the year of harvest
+  - T[-X:-1] -> only for winter crops: daily temperatures [°C x 10] of the year of sowing (-X=DOY-365) beginning with the DOY of sowing
+  - T_SUMS -> phase- and station-specific temperature sums
+  - DOY_PHASE -> DOY on which a specific temperature sum quantile is exceeded
+* DOY_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific interpolation result
+* [KSV,SE]_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
