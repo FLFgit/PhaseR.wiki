@@ -29,4 +29,4 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
   - T_SUMS -> phase- and station-specific temperature sums
   - DOY_PHASE -> DOY on which a specific temperature sum quantile is exceeded
 * DOY_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific interpolation result
-* [KSV,SE]_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
+* KSV,SE_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
