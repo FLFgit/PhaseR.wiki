@@ -1,4 +1,4 @@
-Interpolation of filtered phenological observations
+Interpolation of filtered optimal phenological observations
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
