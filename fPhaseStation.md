@@ -1,5 +1,5 @@
 Coupling of year- and phase-specific observations and corresponding phenological stations
-* A shape file of all available phenological stations is related to year- and phase-specific observations (output from function [fImportPhenObs}(https://github.com/EMRAgit/fPHASE/wiki/fImportPhenObs)). 
+* A shape file of all available phenological stations is related to year- and phase-specific observations (output from function [fImportPhenObs](https://github.com/EMRAgit/fPHASE/wiki/fImportPhenObs)). 
 * During the coupling operation, the actual observed phase-specific days of the year (DOY) and the corresponding starting DOYs are determined.
 * There are two options to determin starting DOYs (column "DOY_start"):
    - Summer crops -> DOY_start = 1
