@@ -14,7 +14,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 * F.STD=1.5 -> applying a statistical filter, which compares the absolute mean error of observed and critical DOYs with a user-defined F.STD value of observed DOY standard deviation (default = 1.5)
 
 ## Output
-* QOPT[PLANT]-[PHASE]_[YEAR]_FSTD[1-10].csv -> quantile specific accuracy metrics
+* OPT[PLANT]-[PHASE]_[YEAR]_FSTD[XX].csv -> quantile specific accuracy metrics for each standard deviation filtering variant
   - Q -> quantile
   - R -> Pearson correlation coefficient between observed and critical (filtered) DOYs
   - RMSE -> Root Mean Square Error between between observed and critical (filtered) DOYs
