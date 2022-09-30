@@ -35,7 +35,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
   - DOY_PHASE -> DOY on which a specific temperature sum quantile is exceeded
 * DOY_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific interpolation result
 * if SPACC=FALSE: KSV,SE_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
-* if VALIDATION=TRUEM: VAM_[PLANT]-[PHASE]_[YEAR].csv -> phase-and year-specific global accuracy metrics (MSE, MAE, RMSE, R²)
+* if VALIDATION=TRUEM: VAM_[PLANT]-[PHASE]_[YEAR].csv -> phase-and year-specific global accuracy metrics ([MSE](https://en.wikipedia.org/wiki/Mean_squared_error), [MAE](https://en.wikipedia.org/wiki/Mean_absolute_error), [RMSE](https://en.wikipedia.org/wiki/Root-mean-square_deviation), [Coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination) R2)
 
 
 
