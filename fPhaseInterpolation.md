@@ -15,7 +15,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
 * KRIGE=TRUE -> KRIGE interpolation is carried out
 * SPLINE=FALSE -> SPLINE interpolation is excecuted 
 * VALIDATION=TRUE -> global validation procedure is carried out
-* SPACC=FALSE -> derivation of local, phase-and year-specific spatial accuracy metrics "KRIGE standard variation" (KSV) or "SPLINE standard error" (SE)
+* SPACC=FALSE -> derivation of local, phase-and year-specific spatial accuracy metrics
 
 ## Output
 * DOY_[PLANT]-[PHASE]_[YEAR].shp -> shape file of optimal filtered observations
@@ -34,8 +34,8 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
   - T_SUMS -> phase- and station-specific temperature sums
   - DOY_PHASE -> DOY on which a specific temperature sum quantile is exceeded
 * DOY_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific interpolation result
-* if SPACC=FALSE: KSV,SE_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
-* if VALIDATION=TRUEM: VAM_[PLANT]-[PHASE]_[YEAR].csv -> phase-and year-specific global accuracy metrics ([MSE](https://en.wikipedia.org/wiki/Mean_squared_error), [MAE](https://en.wikipedia.org/wiki/Mean_absolute_error), [RMSE](https://en.wikipedia.org/wiki/Root-mean-square_deviation), [Coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination) R2)
+* if SPACC=FALSE: KSV,SE_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific [KRIGE standard variation](https://cran.r-project.org/package=automap) (KSV) or [SPLINE standard error](https://cran.r-project.org/web/packages/raster/index.html) (SE)
+* if VALIDATION=TRUEM: VAM_[PLANT]-[PHASE]_[YEAR].csv -> phase-and year-specific global accuracy metrics ([MSE](https://en.wikipedia.org/wiki/Mean_squared_error), [MAE](https://en.wikipedia.org/wiki/Mean_absolute_error), [RMSE](https://en.wikipedia.org/wiki/Root-mean-square_deviation), [R2](https://en.wikipedia.org/wiki/Coefficient_of_determination))
 
 
 
