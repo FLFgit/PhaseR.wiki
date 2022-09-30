@@ -4,13 +4,18 @@ Interpolation of filtered optimal phenological observations
 https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
 
 ## Parameters
-* DEM.DIR -> directory of digital elevation model (DEM) file
-* PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+* PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * SHP.DIR-> directory with filtered phenological observations (result from function [fFilterAssessment](https://github.com/EMRAgit/fPHASE/wiki/fFilterAssessment)
+* SHP.EPSG
+* DEM.DIR -> directory of digital elevation model (DEM) file
+* DEM.GRID
+* DEM.EPSG
 * OUT.DIR -> directory of interpolation result
-* KRIGE=TRUE -> KRIGE interpolation is carried out; otherwise a SPLINE interpolation is excecuted
-
+* KRIGE=TRUE -> KRIGE interpolation is carried out
+* SPLINE=FALSE -> SPLINE interpolation is excecuted 
+* VALIDATION=TRUE -> global validation procedure is carried out
+* SPACC=FALSE -> derivation of local, phase-and year-specific spatial accuracy metrics "KRIGE standard variation" (KSV) or "SPLINE standard error" (SE)
 
 ## Output
 * DOY_[PLANT]-[PHASE]_[YEAR].shp -> shape file of optimal filtered observations
@@ -29,4 +34,4 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fPhaseInterpolation.R
   - T_SUMS -> phase- and station-specific temperature sums
   - DOY_PHASE -> DOY on which a specific temperature sum quantile is exceeded
 * DOY_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific interpolation result
-* KSV,SE_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
+* if KSV,SE_[PLANT]-[PHASE]_[YEAR].tif -> phase-and year-specific KRIGE standard variation (KSV) or SPLINE standard error (SE)
