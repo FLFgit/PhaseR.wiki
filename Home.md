@@ -3,7 +3,7 @@ The PHASE model enables the automatic derivation of Germany-wide raster data rep
 
 <figure>
  <img src="https://github.com/EMRAgit/fPHASE/blob/master/input/Workflow_PhaseR.png" out.width=15% />
- <div<figcaption>Figure 1: Relations between functions to download and interpolate year- and plant-specific phenological phases. F - standard deviation intervall, P - crop-specific phenological phase.
+ <div<figcaption>Figure 1: Relations between functions to download and interpolate year- and plant-specific phenological phases. F - standard deviation interval, P - crop-specific phenological phase.
 </figcaption></div>
 </figure>
 
