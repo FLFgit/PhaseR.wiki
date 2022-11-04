@@ -11,7 +11,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 * OUT.DIR -> directory of filtering result
 * Q1 -> start of the quantitle intervall
 * Q2 -> end of the quantitle intervall
-* F.STD=1.5 -> applying a statistical filter, which compares the absolute mean error of observed and critical DOYs with a user-defined F.STD value of observed DOY standard deviation (default = 1.5)
+* F.STD=1.5 -> standard deviation interval (default = 1.5)
 
 ## Output
 * OPT[PLANT]-[PHASE]_[YEAR]_FSTD[XX].csv -> quantile specific accuracy metrics for each standard deviation filtering variant
