@@ -1,4 +1,4 @@
-Download [phenological observations](https://github.com/EMRAgit/fPHASE/blob/master/input/DESCRIPTION_obsgermany_phenology_annual_reporters_crops_historical_en.pdf) from the [DWD Climate Data Centre](https://www.dwd.de/EN/climate_environment/cdc/cdc_node.html) (CDC) Open Data server
+Download [phenological observations](https://github.com/EMRAgit/fPHASE/blob/master/input/DESCRIPTION_obsgermany_phenology_annual_reporters_crops_historical_en.pdf) from the [DWD Climate Data Centre](https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/) (CDC)
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fDownloadPhenObs.R
