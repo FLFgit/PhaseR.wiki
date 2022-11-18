@@ -1,7 +1,7 @@
 Calculation of effective temperatures and temperature summation
 * For a specfic vegetation period and phase, the corresponding phenological observations and daily temperatures are coupled.
 * A vegetation period of summer crops only considers the year of interest. In contrast, a vegetation period of winter crops starts in the previous year on the DOY of sowing. 
-* Before the actual temperature summation, plant-specific base temperatures are substracted, negative temperatures are deleted and the remaing temperature values are weighted by a day length factor. 
+* Before the actual temperature summation, plant-specific base temperatures are substracted, negative temperatures are deleted and the remaining temperature values are weighted by a day length factor. 
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fTeffSum.R
