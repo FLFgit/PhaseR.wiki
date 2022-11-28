@@ -16,7 +16,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 ## Output
 * OPT[PLANT]-[PHASE]_[YEAR]_FSTD[XX].csv -> quantile specific accuracy metrics for each standard deviation filtering variant
   - Q -> quantile
-  - R -> Pearson correlation coefficient between observed and critical (filtered) DOYs
+  - COR -> Pearson correlation coefficient between observed and critical (filtered) DOYs
   - RMSE -> Root Mean Square Error between between observed and critical (filtered) DOYs
   - MAE ->  Mean Absolute Error between between observed and critical (filtered) DOYs
   - SN -> Station number
