@@ -19,6 +19,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
   - R -> Pearson correlation coefficient between observed and critical (filtered) DOYs
   - RMSE -> Root Mean Square Error between between observed and critical (filtered) DOYs
   - MAE ->  Mean Absolute Error between between observed and critical (filtered) DOYs
+  - SN -> Station number
 
 * DOY[PLANT]-[PHASE]_[YEAR]_FSTD[F.STD].shp -> Shape file of phase-specific daily temperatures and temperature sums
   - GRID_ID -> raster cell ID related to WEATHER_GRID_EPSG31467.shp
