@@ -14,7 +14,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 * F.STD=1.5 -> standard deviation interval (default = 1.5)
 
 ## Output
-* OPT[PLANT]-[PHASE]_[YEAR]_FSTD[XX].csv -> quantile specific accuracy metrics for each standard deviation filtering variant
+* OPT[PLANT]-[PHASE]_[YEAR]_FSTD[XX].csv -> quantile specific accuracy metrics for every standard deviation filtering variant
   - Q -> quantile
   - COR -> Pearson correlation coefficient between observed and critical (filtered) DOYs
   - RMSE -> Root Mean Square Error between between observed and critical (filtered) DOYs
