@@ -1,4 +1,4 @@
-Extract best filtered observation varian
+Extract best filtered observation variant
 
 ## Source
 https://github.com/EMRAgit/fPHASE/blob/master/function/fOptShp.R
