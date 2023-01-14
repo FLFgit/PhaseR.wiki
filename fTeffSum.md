@@ -15,7 +15,7 @@ Shape file of phase-specific daily temperatures and temperature sums
 * GRID_ID -> raster cell ID related to WEATHER_GRID_EPSG31467.shp
 * LON -> Longitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
 * LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
-* STATION_ID -> ID of a phenological observation station
+* STATION -> ID of a phenological observation station
 * YEAR -> year of observation
 * PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
