@@ -9,7 +9,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
 * PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
 * YEAR -> year of observation
 * OUT.DIR -> directory of filtering result
-* Q1 -> start of the quantitle intervall
+* Q1 -> start of the quantile intervall
 * Q2 -> end of the quantitle intervall
 * F.STD=1.5 -> standard deviation interval (default = 1.5)
 
