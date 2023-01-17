@@ -8,7 +8,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fFilterAssessment.R
 * PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
 * YEARS -> years of observation
-* F.STD -> standard deviation variant
+* F.STD -> standard deviation factor
 * MAE=TRUE ->  mean absolute error is used to assess filtered observation variants
 
 ## Output
