@@ -8,6 +8,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fFilterAssessment.R
 * PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
 * PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
 * YEARS -> years of observation
+* F.STD -> standard deviation variant
 * MAE=TRUE ->  mean absolute error is used to assess filtered observation variants
 
 ## Output
@@ -19,7 +20,7 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fFilterAssessment.R
   - PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
   - PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
   - SN -> Observation sample number 
-  - SD -> F.STD value
+  - STD -> F.STD value
   - YEAR -> year of observation
   - OPT -> result of COR*SN (MAE=FALSE) or COR*SN/MAE (MAE=TRUE)
 
@@ -31,6 +32,6 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fFilterAssessment.R
   - PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
   - PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
   - SN -> Observation sample number 
-  - SD -> F.STD value
+  - STD -> F.STD value
   - YEAR -> year of observation
   - OPT -> maximum value of COR*SN (MAE=FALSE) or COR*SN/MAE (MAE=TRUE)
